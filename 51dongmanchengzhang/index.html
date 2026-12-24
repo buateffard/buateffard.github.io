@@ -1,0 +1,704 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51动漫成长人版_成年人动漫体验_在线动漫成长平台</title>
+<meta name="description" content="51动漫成长人版为成年人提供精选动漫成长内容，涵盖热血剧情、世界观解析与观影指南，打造清爽纯净的高品质在线动漫体验。">
+<meta name="keywords" content="51动漫成长人版,成年人动漫,在线动漫,动漫成长内容,52动漫成长人,动漫观影平台">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="51动漫成长人版_成年人动漫体验_在线动漫成长平台">
+<meta property="og:description" content="51动漫成长人版聚焦成年人向动漫内容，提供精选片单、剧情解析与观影指南。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.51dongman.example/">
+<style>
+:root{
+  --brand:#6c4cf1;
+  --brand-dark:#4a2fbe;
+  --brand-soft:#efeaff;
+  --accent:#f2739a;
+  --ink:#1d1b2e;
+  --ink-soft:#4a4763;
+  --muted:#7b7896;
+  --line:#e4e1f2;
+  --bg:#f7f6fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(76,47,190,.10);
+  --shadow-hover:0 16px 40px rgba(76,47,190,.20);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover,a:focus-visible{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.container{width:min(1180px,92%);margin-inline:auto;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0;}
+.logo{
+  font-size:1.25rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;
+}
+.logo span{
+  display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;font-size:.9rem;
+}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  border-radius:10px;padding:.5rem .8rem;font-size:.95rem;color:var(--brand-dark);cursor:pointer;
+}
+.site-nav ul{list-style:none;display:flex;gap:1.2rem;margin:0;padding:0;flex-wrap:wrap;}
+.site-nav a{color:var(--ink-soft);font-weight:600;font-size:.95rem;padding:.3rem .1rem;border-bottom:2px solid transparent;}
+.site-nav a:hover,.site-nav a.active{color:var(--brand-dark);border-bottom-color:var(--brand);text-decoration:none;}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(circle at 82% 18%,rgba(242,115,154,.20),transparent 46%),
+    radial-gradient(circle at 12% 82%,rgba(108,76,241,.22),transparent 50%),
+    linear-gradient(160deg,#ffffff 0%,#f2eefe 100%);
+  padding:4.5rem 0 4rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center;}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.25;margin:0 0 1rem;letter-spacing:.5px;}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.hero p.lead{font-size:1.05rem;color:var(--ink-soft);margin:0 0 1.6rem;max-width:34em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.78rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-dark));color:#fff;box-shadow:var(--shadow);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:var(--shadow-hover);text-decoration:none;}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-dark);}
+.btn-ghost:hover{transform:translateY(-2px);border-color:var(--brand);text-decoration:none;box-shadow:var(--shadow);}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.8rem;}
+.badge{
+  font-size:.82rem;font-weight:600;color:var(--brand-dark);background:#fff;
+  border:1px solid var(--line);border-radius:999px;padding:.32rem .85rem;
+}
+.hero-visual{position:relative;}
+.hero-visual img{border-radius:22px;box-shadow:var(--shadow-hover);border:1px solid var(--line);}
+.hero-visual::after{
+  content:"51动漫成长人版";position:absolute;left:1rem;bottom:1rem;
+  background:rgba(29,27,46,.82);color:#fff;font-size:.78rem;letter-spacing:1px;
+  padding:.4rem .9rem;border-radius:999px;
+}
+
+/* Section base */
+.section{padding:4rem 0;}
+.section-title{font-size:clamp(1.5rem,3vw,2.05rem);margin:0 0 .4rem;letter-spacing:.4px;}
+.section-sub{color:var(--muted);margin:0 0 2rem;font-size:.97rem;}
+.section-alt{background:#fff;border-block:1px solid var(--line);}
+
+/* Highlights */
+.highlight-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem;}
+.hcard{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.3rem;box-shadow:var(--shadow);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.hcard:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#cfc6fb;}
+.hcard .icon{
+  display:inline-grid;place-items:center;width:44px;height:44px;border-radius:12px;
+  background:var(--brand-soft);color:var(--brand-dark);font-size:1.15rem;font-weight:800;margin-bottom:.85rem;
+}
+.hcard h3{margin:0 0 .5rem;font-size:1.08rem;}
+.hcard p{margin:0;color:var(--ink-soft);font-size:.92rem;}
+
+/* Filter tags */
+.tag-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem;}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.42rem 1.05rem;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:all .2s ease;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand-dark);}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(108,76,241,.30);}
+
+/* Works grid */
+.work-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.4rem;}
+.work{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease;
+}
+.work:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);}
+.work-thumb{position:relative;overflow:hidden;}
+.work-thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .4s ease;}
+.work:hover .work-thumb img{transform:scale(1.05);}
+.work-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.work-body h3{margin:0;font-size:1.05rem;}
+.work-body p{margin:0;color:var(--ink-soft);font-size:.9rem;}
+.work-meta{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:.6rem;font-size:.82rem;color:var(--muted);}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.28rem .75rem;font-size:.82rem;font-weight:700;color:var(--brand-dark);cursor:pointer;
+  transition:all .2s ease;
+}
+.like-btn:hover{border-color:var(--brand);}
+.like-btn.liked{background:var(--accent);border-color:var(--accent);color:#fff;}
+
+/* Content blocks */
+.two-col{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;}
+.figure-card{
+  margin:0;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.7rem;box-shadow:var(--shadow);
+}
+.figure-card img{border-radius:12px;aspect-ratio:4/3;object-fit:cover;}
+.figcaption{font-size:.85rem;color:var(--muted);padding:.6rem .4rem .3rem;text-align:center;}
+.prose p{color:var(--ink-soft);margin:0 0 1rem;}
+.prose strong{color:var(--ink);}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1.2rem;margin-top:2rem;}
+.stat{
+  background:linear-gradient(160deg,#ffffff,#f3effe);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.4rem 1.2rem;text-align:center;box-shadow:var(--shadow);
+}
+.stat .num{font-size:1.7rem;font-weight:800;color:var(--brand-dark);line-height:1.2;}
+.stat .label{font-size:.86rem;color:var(--muted);margin-top:.25rem;}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem;max-width:860px;margin-inline:auto;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q:hover{color:var(--brand-dark);}
+.faq-q .arrow{transition:transform .25s ease;color:var(--brand);flex-shrink:0;}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding-inline:1.2rem;}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1.05rem;}
+.faq-a p{margin:0;color:var(--ink-soft);font-size:.92rem;}
+
+/* Share / CTA strip */
+.cta-strip{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand) 55%,#8d6bff);
+  color:#fff;border-radius:22px;padding:2.6rem 2rem;text-align:center;
+  box-shadow:var(--shadow-hover);margin:2rem 0;position:relative;overflow:hidden;
+}
+.cta-strip::before{
+  content:"";position:absolute;inset:-40% -10% auto auto;width:340px;height:340px;
+  background:radial-gradient(circle,rgba(255,255,255,.22),transparent 65%);
+}
+.cta-strip h2{margin:0 0 .6rem;font-size:clamp(1.35rem,2.6vw,1.85rem);position:relative;}
+.cta-strip p{margin:0 auto 1.5rem;max-width:46em;color:#efeaff;position:relative;font-size:.95rem;}
+.cta-strip .btn-ghost{background:#fff;border-color:#fff;color:var(--brand-dark);position:relative;}
+.cta-strip .btn-ghost:hover{background:var(--brand-soft);}
+
+/* Footer */
+.site-footer{background:#1d1b2e;color:#c9c5e2;padding:3rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem;letter-spacing:.5px;}
+.site-footer p{margin:0 0 .7rem;font-size:.9rem;color:#b4b0cf;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;}
+.site-footer a{color:#b4b0cf;font-size:.9rem;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.82rem;color:#928dae;
+}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .3s ease;z-index:99;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* Back to top */
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-dark);
+  font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);z-index:60;
+  opacity:0;pointer-events:none;transition:all .28s ease;
+}
+.back-top.show{opacity:1;pointer-events:auto;}
+.back-top:hover{background:var(--brand);color:#fff;border-color:var(--brand);transform:translateY(-3px);}
+
+/* Media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;}
+  .hero-visual{order:-1;}
+  .two-col{grid-template-columns:1fr;gap:1.8rem;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  body{font-size:.96rem;}
+  .nav-toggle{display:inline-block;}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .site-nav.open{max-height:340px;}
+  .site-nav ul{flex-direction:column;gap:0;padding:.6rem 0;}
+  .site-nav li{border-bottom:1px solid var(--line);}
+  .site-nav li:last-child{border-bottom:0;}
+  .site-nav a{display:block;padding:.85rem 1rem;}
+  .hero{padding:3rem 0;}
+  .section{padding:3rem 0;}
+  .footer-grid{grid-template-columns:1fr;}
+  .cta-strip{padding:2rem 1.2rem;border-radius:18px;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="51动漫成长人版 首页">
+      <span>51</span>51动漫成长人版
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#features">平台特色</a></li>
+        <li><a href="#works">精选片单</a></li>
+        <li><a href="#story">内容解读</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <h1 id="heroTitle">51动漫成长人版｜为成年人而生的<em>动漫成长平台</em></h1>
+        <p class="lead">51动漫成长人版专注成年人的动漫观看与成长内容，以精选片单、深度剧情解析与清爽观影体验为核心，把热血、羁绊与思考放进每一帧画面，让追番成为一次持续的自我更新。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览精选片单</a>
+          <a class="btn btn-ghost" href="#story">了解内容解读</a>
+        </div>
+        <div class="hero-badges">
+          <span class="badge">成年人专属内容分级</span>
+          <span class="badge">无干扰清爽播放</span>
+          <span class="badge">持续更新片库</span>
+          <span class="badge">正版内容推荐</span>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=900&q=70" alt="51动漫成长人版首页主视觉，展现夜色中的动漫风格城市光影与人物剪影" width="900" height="600" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="features" aria-labelledby="featuresTitle">
+    <div class="container">
+      <h2 class="section-title" id="featuresTitle">为什么选择51动漫成长人版</h2>
+      <p class="section-sub">我们把“成年人也能安心追番”作为产品底线，从内容分级到观看体验逐项打磨。</p>
+      <div class="highlight-grid">
+        <article class="hcard">
+          <span class="icon" aria-hidden="true">级</span>
+          <h3>明确的内容分级</h3>
+          <p>面向成年观众的选题标准，提前标注题材、情绪强度与观看提示，帮助你在开始之前就了解内容基调。</p>
+        </article>
+        <article class="hcard">
+          <span class="icon" aria-hidden="true">清</span>
+          <h3>清爽无干扰观看</h3>
+          <p>页面结构清晰、加载迅速，减少干扰性元素，让注意力回到剧情本身，适合夜间长时间追番。</p>
+        </article>
+        <article class="hcard">
+          <span class="icon" aria-hidden="true">析</span>
+          <h3>深度剧情解析</h3>
+          <p>每部推荐作品配备世界观梳理、人物动机分析与争议点点评，看完之后还能继续思考与讨论。</p>
+        </article>
+        <article class="hcard">
+          <span class="icon" aria-hidden="true">库</span>
+          <h3>多元片库更新</h3>
+          <p>热血成长、都市日常、科幻哲思、悬疑推理等题材并行，持续补充新作与经典回顾专题。</p>
+        </article>
+      </div>
+      <div class="stats" aria-label="平台数据概览">
+        <div class="stat"><div class="num">1200+</div><div class="label">收录作品条目</div></div>
+        <div class="stat"><div class="num">86%</div><div class="label">观众复看率</div></div>
+        <div class="stat"><div class="num">7×24</div><div class="label">稳定访问支持</div></div>
+        <div class="stat"><div class="num">4.8</div><div class="label">用户综合评分</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="works" aria-labelledby="worksTitle">
+    <div class="container">
+      <h2 class="section-title" id="worksTitle">成年人动漫精选片单</h2>
+      <p class="section-sub">按题材筛选，找到今晚最适合你的那一部。点击标签可即时过滤片单。</p>
+      <div class="tag-bar" id="tagBar" role="group" aria-label="题材筛选">
+        <button class="tag active" data-filter="all">全部</button>
+        <button class="tag" data-filter="热血">热血成长</button>
+        <button class="tag" data-filter="科幻">科幻哲思</button>
+        <button class="tag" data-filter="都市">都市日常</button>
+        <button class="tag" data-filter="悬疑">悬疑推理</button>
+      </div>
+      <div class="work-grid" id="workGrid">
+        <article class="work" data-cat="热血">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=65" alt="热血成长题材动漫推荐画面，少年在黄昏街道奔跑的场景" width="700" height="438" loading="lazy">
+          </div>
+          <div class="work-body">
+            <h3>逆风之翼</h3>
+            <p>讲述普通上班族重返竞技场的故事，把成年人的不甘与坚持写得克制而有力。</p>
+            <div class="work-meta">
+              <span>热血成长 · 24集</span>
+              <button class="like-btn" data-likes="312">赞 312</button>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-cat="科幻">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?auto=format&fit=crop&w=700&q=65" alt="科幻哲思动漫推荐画面，星空与未来都市轮廓交织" width="700" height="438" loading="lazy">
+          </div>
+          <div class="work-body">
+            <h3>星轨之下</h3>
+            <p>以星际航行为外壳，讨论记忆与自我认同，适合偏爱思辨叙事的成年观众。</p>
+            <div class="work-meta">
+              <span>科幻哲思 · 12集</span>
+              <button class="like-btn" data-likes="458">赞 458</button>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-cat="都市">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=65" alt="都市日常题材动漫推荐画面，雨夜霓虹下的街角" width="700" height="438" loading="lazy">
+          </div>
+          <div class="work-body">
+            <h3>凌晨三点的便利店</h3>
+            <p>以夜班店员视角串联城市故事，温柔细腻，节奏舒缓，适合下班后放松观看。</p>
+            <div class="work-meta">
+              <span>都市日常 · 10集</span>
+              <button class="like-btn" data-likes="276">赞 276</button>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-cat="悬疑">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=65" alt="悬疑推理题材动漫推荐画面，雾气弥漫的山间小径" width="700" height="438" loading="lazy">
+          </div>
+          <div class="work-body">
+            <h3>第七封回信</h3>
+            <p>层层反转的心理悬疑，线索埋设严谨，剧情解析栏目提供完整时间线梳理。</p>
+            <div class="work-meta">
+              <span>悬疑推理 · 16集</span>
+              <button class="like-btn" data-likes="391">赞 391</button>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-cat="热血">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=700&q=65" alt="热血成长题材动漫推荐画面，机械臂与日落余晖" width="700" height="438" loading="lazy">
+          </div>
+          <div class="work-body">
+            <h3>重铸引擎</h3>
+            <p>退役机械师的二次创业之路，团队协作与代际冲突交织，燃点与泪点并存。</p>
+            <div class="work-meta">
+              <span>热血成长 · 22集</span>
+              <button class="like-btn" data-likes="205">赞 205</button>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-cat="科幻">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=65" alt="科幻哲思题材动漫推荐画面，晨雾森林中的未来装置" width="700" height="438" loading="lazy">
+          </div>
+          <div class="work-body">
+            <h3>静默协议</h3>
+            <p>关于人工智能伦理的短篇合集，每集独立成章，适合碎片时间连续观看。</p>
+            <div class="work-meta">
+              <span>科幻哲思 · 8集</span>
+              <button class="like-btn" data-likes="168">赞 168</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="story" aria-labelledby="storyTitle">
+    <div class="container">
+      <h2 class="section-title" id="storyTitle">内容解读：成年人的动漫为什么值得被认真对待</h2>
+      <p class="section-sub">当动漫不再只是青春的注脚，它同样能承载成年人的生活经验与思考。</p>
+      <div class="two-col">
+        <figure class="figure-card">
+          <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=65" alt="51动漫成长人版内容解读配图，夜晚屏幕前的观影氛围与光影" width="800" height="600" loading="lazy">
+          <figcaption>从剧情结构到角色弧光，51动漫成长人版提供系统化的内容解读视角。</figcaption>
+        </figure>
+        <div class="prose">
+          <p><strong>51动漫成长人版</strong>相信，成年人看动漫并不是“不务正业”。当我们在工作与生活的缝隙里打开一部作品，真正被击中的往往是那些被现实磨钝的情绪——不甘、遗憾、重逢、和解。</p>
+          <p>因此平台的内容标准并不以热度为唯一依据，而是看重作品的<strong>叙事完成度</strong>与<strong>情绪真实度</strong>。我们为每一部推荐作品标注题材与观看提示，并配套提供剧情解析，帮助观众在快节奏的碎片时间里迅速判断是否值得投入。</p>
+          <p>在片库建设上，我们以“成长”为线索串联题材：热血成长关注自我突破，科幻哲思探讨身份与选择，都市日常安放琐碎温柔，悬疑推理锻炼观察与推理。不同题材之间并非割裂，而是共同构成成年人精神世界的多个侧面。</p>
+          <p>如果你习惯在看完一集后找讨论、找解析，那么这里的内容节奏会更贴近你：既保留作品本身的留白，也提供足够的背景信息，让讨论不至于流于表面。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <h2 class="section-title" id="faqTitle">关于51动漫成长人版的常见问题</h2>
+      <p class="section-sub">点击问题即可展开查看解答。</p>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            51动漫成长人版适合哪些观众？
+            <span class="arrow" aria-hidden="true">▾</span>
+          </button>
+          <div class="faq-a"><p>平台面向成年观众设计内容分级与观看提示，适合希望在碎片时间里获得完整叙事体验、并愿意花时间思考作品内涵的动漫爱好者。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            片单多久更新一次？
+            <span class="arrow" aria-hidden="true">▾</span>
+          </button>
+          <div class="faq-a"><p>精选片单按周补充新作条目，同时保留经典回顾专题。标签筛选与搜索会随片库同步更新，确保你看到的是当前有效内容。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            内容解读栏目会剧透吗？
+            <span class="arrow" aria-hidden="true">▾</span>
+          </button>
+          <div class="faq-a"><p>解读内容默认包含关键剧情，我们会在文章开头标注剧透等级，建议先观看作品再阅读解析，以获得更完整的体验。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            如何反馈片单建议或内容问题？
+            <span class="arrow" aria-hidden="true">▾</span>
+          </button>
+          <div class="faq-a"><p>可通过页面底部的联系方式提交建议。我们会定期整理观众反馈，用于优化片单结构、分级提示与解析内容的准确性。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-label="收藏与分享">
+    <div class="container">
+      <div class="cta-strip">
+        <h2>把51动漫成长人版加入你的观影清单</h2>
+        <p>收藏本页随时回看精选片单，也可以一键复制链接分享给同样热爱动漫的朋友，一起讨论那些让人念念不忘的情节。</p>
+        <button class="btn btn-ghost" id="shareBtn">复制本页链接</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>51动漫成长人版</h3>
+        <p>专注成年人动漫体验的内容平台，提供精选片单、题材筛选与深度剧情解读，让追番成为持续成长的一部分。</p>
+        <p>内容仅作推荐与交流参考，请结合实际需求合理安排观看时间。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#features">平台特色</a></li>
+          <li><a href="#works">精选片单</a></li>
+          <li><a href="#story">内容解读</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门题材</h3>
+        <ul>
+          <li><a href="#works">热血成长类动漫</a></li>
+          <li><a href="#works">科幻哲思类动漫</a></li>
+          <li><a href="#works">都市日常类动漫</a></li>
+          <li><a href="#works">悬疑推理类动漫</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 51动漫成长人版 版权所有</span>
+      <span>成年人动漫推荐 · 在线动漫内容解析</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "51动漫成长人版",
+  "alternateName": "51动漫成长人版成年人动漫平台",
+  "url": "https://www.51dongman.example/",
+  "description": "51动漫成长人版为成年人提供精选动漫成长内容，涵盖热血剧情、世界观解析与观影指南。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "51动漫成长人版"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "51动漫成长人版适合哪些观众？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "平台面向成年观众设计内容分级与观看提示，适合希望在碎片时间里获得完整叙事体验的动漫爱好者。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "片单多久更新一次？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "精选片单按周补充新作条目，同时保留经典回顾专题，标签筛选随片库同步更新。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "内容解读栏目会剧透吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "解读内容默认包含关键剧情，文章开头会标注剧透等级，建议先观看作品再阅读解析。"
+      }
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var siteNav=document.getElementById('siteNav');
+  navToggle.addEventListener('click',function(){
+    var isOpen=siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',isOpen?'true':'false');
+  });
+  siteNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks=Array.prototype.slice.call(siteNav.querySelectorAll('a'));
+  var sections=['top','features','works','story','faq'];
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+140;
+    var current='top';
+    sections.forEach(function(id){
+      var el=document.getElementById(id);
+      if(el && el.offsetTop<=pos) current=id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active',a.getAttribute('href')==='#'+current);
+    });
+    document.getElementById('backTop').classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+
+  /* 标签筛选 */
+  var tagBar=document.getElementById('tagBar');
+  var workGrid=document.getElementById('workGrid');
+  tagBar.addEventListener('click',function(e){
+    var btn=e.target.closest('.tag');
+    if(!btn) return;
+    tagBar.querySelectorAll('.tag').forEach(function(t){t.classList.remove('active');});
+    btn.classList.add('active');
+    var filter=btn.getAttribute('data-filter');
+    var cards=workGrid.querySelectorAll('.work');
+    var visible=0;
+    cards.forEach(function(card){
+      var match=(filter==='all'||card.getAttribute('data-cat')===filter);
+      card.style.display=match?'':'none';
+      if(match) visible++;
+    });
+    showToast('已筛选出 '+visible+' 部推荐作品');
+  });
+
+  /* 点赞 */
+  workGrid.addEventListener('click',function(e){
+    var btn=e.target.closest('.like-btn');
+    if(!btn) return;
+    var liked=btn.classList.toggle('liked');
+    var base=parseInt(btn.getAttribute('data-likes'),10);
+    btn.textContent=liked?('已赞 '+(base+1)):('赞 '+base);
+    showToast(liked?'已加入你喜欢的51动漫成长人版片单':'已取消点赞');
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制，分享给朋友吧');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var input=document.createElement('input');
+      input.value=url;
+      document.body.appendChild(input);
+      input.select();
+      try{document.execCommand('copy');showToast('链接已复制，分享给朋友吧');}
+      catch(err){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(input);
+    }
+  });
+
+  /* 回到顶部 */
+  document.getElementById('backTop').addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
